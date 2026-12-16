@@ -3,17 +3,25 @@
 import InnerLayout from "@/views/layouts/inner-layout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 import UndergradNav from "@/views/undergraduate-students/UndergradNav.vue";
+import {computed} from "vue";
+import {useRoute} from 'vue-router';
 
+const route = useRoute();
+
+const isOnHomepage = computed(() => {
+  return route.name === 'undergraduate-home';
+})
 </script>
 
 <template>
 
   <inner-layout>
 
-    <h1>Undergraduate Students</h1>
+    <h1 v-if="isOnHomepage">Undergraduate Students</h1>
 
     <two-column-layout>
       <template #left-top>
+        <h2 v-if="!isOnHomepage">Undergraduate Students</h2>
         <undergrad-nav/>
       </template>
 
@@ -36,6 +44,11 @@ h1 {
   text-align: center;
   border-bottom: var(--burgundy) solid 10px;
   line-height: 0.6;
+}
+
+h2 {
+  font-size: 0.8rem;
+  text-align: left;
 }
 
 @media screen and (width >= 600px) {
