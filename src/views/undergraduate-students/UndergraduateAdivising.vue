@@ -6,7 +6,7 @@ import advisingInformation from "@/data/advising-information.js";
   <section class="advising">
     <h2>Advising</h2>
 
-    <div class="adivising-topics" v-for="topic in advisingInformation">
+    <div class="advising-topics" v-for="topic in advisingInformation">
       <h3 v-if="topic.topic">{{topic.topic}}</h3>
       <p>{{topic.content}}</p>
     </div>
@@ -24,7 +24,7 @@ import advisingInformation from "@/data/advising-information.js";
     text-transform: capitalize;
   }
 
-  .adivising-topics {
+  .advising-topics {
     h3 {
       font-size: 1rem;
       color: black;
