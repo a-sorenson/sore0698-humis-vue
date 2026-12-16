@@ -8,6 +8,10 @@ import FacultyListing from "@/views/faculty-and-staff/FacultyListing.vue";
 import StaffListing from "@/views/faculty-and-staff/StaffListing.vue";
 import NewFaculty from "@/views/faculty-and-staff/NewFaculty.vue";
 import FacultyDetails from "@/views/faculty-and-staff/FacultyDetails.vue";
+import UndergraduateLandingPage from "@/views/undergraduate-students/UndergraduateLandingPage.vue";
+import UndergraduateAdivising from "@/views/undergraduate-students/UndergraduateAdivising.vue";
+import Error from "@/views/Error.vue";
+import UndergraduateHome from "@/views/undergraduate-students/UndergraduateHome.vue";
 
 const router = createRouter({
     history: createWebHistory(import.meta.env.BASE_URL),
@@ -67,6 +71,57 @@ const router = createRouter({
             ],
             meta: {
                 prettyName: 'Faculty and Staff',
+            }
+        },
+        {
+            path: '/undergraduate-students',
+            name: 'undergraduate-students',
+            component: UndergraduateLandingPage,
+            redirect: {name: 'undergraduate-home'},
+            children: [
+                {
+                    path: 'undergraduate-home',
+                    name: 'undergraduate-home',
+                    component: UndergraduateHome,
+                },
+                {
+                    path: 'undergraduate-advising',
+                    name: 'undergraduate-advising',
+                    component: UndergraduateAdivising,
+                },
+                {
+                    path: 'requirements',
+                    name: 'requirements',
+                    component: Error,
+                },
+                {
+                    path: 'scholarships',
+                    name: 'scholarships',
+                    component: Error,
+                },
+                {
+                    path: 'graduation',
+                    name: 'graduation',
+                    component: Error,
+                },
+                {
+                    path: 'handbook',
+                    name: 'handbook',
+                    component: Error,
+                },
+                {
+                    path: 'student-advisory-committee',
+                    name: 'student-advisory-committee',
+                    component: Error,
+                },
+                {
+                    path: 'phi-alpha-theta',
+                    name: 'phi-alpha-theta',
+                    component: Error,
+                },
+            ],
+            meta: {
+                prettyName: 'Undergraduate Students',
             }
         }
     ],

@@ -16,7 +16,7 @@ const isOnNewFacultyRoute = computed(() => {
   <section class="faculty-nav">
     <h4>Faculty &amp; Staff</h4>
 
-    <div class="links">
+    <div class="nav-links">
 
       <router-link :to="{ name: 'new-faculty'}">New faculty</router-link>
 
@@ -40,7 +40,7 @@ const isOnNewFacultyRoute = computed(() => {
 <style scoped>
 section.faculty-nav {
 
-  div.links {
+  div.nav-links {
     display: flex;
     flex-direction: column;
     font-size: 0.75rem;

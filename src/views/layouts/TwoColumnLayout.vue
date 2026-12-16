@@ -10,7 +10,7 @@
       <div class="top">
 
         <slot name="left-top">
-          top of left side
+
         </slot>
 
       </div>
@@ -18,7 +18,7 @@
       <div class="bottom">
 
         <slot name="left-bottom">
-          bottom of left side
+
         </slot>
 
       </div>
@@ -27,7 +27,7 @@
     <section class="right-side">
 
       <slot name="right-side">
-        right side
+
       </slot>
 
     </section>
