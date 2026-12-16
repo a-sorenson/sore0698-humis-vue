@@ -40,17 +40,15 @@
 section.two-column-layout {
   display: flex;
   gap: 10px;
-  border: 1px dotted blue;
   min-height: 500px;
 
   section {
-    border: 1px dashed green;
-
     &.left-side {
       width: 35%;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      border-right: black dashed 1px;
     }
 
     &.right-side {
